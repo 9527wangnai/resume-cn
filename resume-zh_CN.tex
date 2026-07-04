@@ -1,0 +1,97 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+% !Mode:: "TeX:UTF-8"
+\documentclass{resume}
+\usepackage{graphicx}
+\usepackage{tabu}
+\usepackage{multirow}
+\usepackage{progressbar}
+\usepackage{zh_CN-Adobefonts_external} % Simplified Chinese Support using external fonts (./fonts/zh_CN-Adobe/)
+% \usepackage{NotoSansSC_external}
+% \usepackage{NotoSerifCJKsc_external}
+% \usepackage{zh_CN-Adobefonts_internal} % Simplified Chinese Support using system fonts
+\usepackage{linespacing_fix} % disable extra space before next section
+\usepackage{cite}
+\usepackage{geometry}
+\geometry{
+	a4paper,           % 纸张大小
+	left=2cm,        % 左页边距
+	right=2cm,       % 右页边距
+	top=1.5cm,         % 上页边距
+	bottom=1.5cm       % 下页边距
+}
+\begin{document}
+\pagenumbering{gobble} % suppress displaying page number
+
+\Large{
+	\begin{tabu}{ c l l }
+		\multirow{5}{1in}{\includegraphics[width=0.88in]{avatar}} & \scshape{xx} & \faBriefcase{算法工程师} \\
+		& \email{xxxx@qq.com} & \faBirthdayCake{ xx岁} \\
+		& \phone{ xxxx} & \faSearch{研究方向xxxxx}\\
+		& \faGraduationCap{xxx届应届生} & \faLanguage{ CET-6} \\
+		& \github{.github/xxxx}& \faMapMarker{籍贯或者学校 xx}
+	\end{tabu}
+}
+\section{\faGraduationCap\  教育背景}
+\small
+\textbf{xxxx大学(985)} \hfill xxxx(研究生) \hfill xxxx -- 至今
+\begin{itemize}
+	\item \textbf{GPA}：3./5.0 \hspace{0.2cm}(TOP 30\%)   
+\end{itemize}
+\textbf{xxxx大学(985)} \hfill xxxx(本科) \hfill xxxx -- xxxxx
+\begin{itemize}
+	\item \textbf{GPA}：3/5.0 \hspace{0.2cm}(TOP 30\%)
+\end{itemize}
+
+\section{\faCogs\  核心技能}
+\begin{itemize}
+	\item 算法模型:YOLOv11-cls、RNN、LSTM、GRU、BERT
+	\item 编程语言：Python、SQL、Pytorch
+	\item 工具平台：Cursor、Trae、Linux、Latex
+\end{itemize}
+\section{\faUsers\ 实习经历}
+\small
+\textbf{xxxx公司} \hfill xxxx \hfill xxx年xxxx月 -- xxxx年xx月
+\datedsubsection{\textbf{项目1}}{}{}
+\begin{itemize}
+	\item 项目一背景
+	\item 你的工作内容
+	\item 最终结果
+\end{itemize}
+\datedsubsection{\textbf{项目二}}{}{}
+\begin{itemize}
+	\item 项目二背景
+	\item 你的工作内容
+	\item 最终结果
+\end{itemize}
+\datedsubsection{\textbf{项目三}}{}{}
+\begin{itemize}
+	\item 项目三背景
+	\item 你的工作内容
+	\item 最终结果
+\end{itemize}
+\section{\faFileTextO\ 科研成果 }
+\begin{itemize}
+	\item  nature 
+	\item  science
+	\item  cell
+\end{itemize}
+
+
+\section{\faTrophy\ 获奖情况}
+\datedline{吹牛大赛一等奖(1/10000)}{2000}
+
+
+\section{\faCommentingO\ 自我评价}
+% increase linespacing [parsep=0.5ex]
+\begin{itemize}[parsep=0.5ex]
+  \item \textbf{专业能力}: 很会吹牛
+  \item \textbf{综合素质}: 很会吹牛
+  
+\end{itemize}
+
+%% Reference
+%\newpage
+%\bibliographystyle{IEEETran}
+%\bibliography{mycite}
+\end{document}
